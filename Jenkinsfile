@@ -3,7 +3,8 @@ pipeline {
     agent any
 
     environment {
-        DOCKER_IMAGE = 'bhatpoorvi1/my-python-app3'
+        PATH="C:\Users\STUDENT\AppData\Local\Programs\DockerDesktop\resources\bin\docker"
+        DOCKER_IMAGE = 'my-python-app3'
         IMAGE_TAG = 'latest'
         CONTAINER_NAME = 'my-python-container'
         APP_PORT = '5000'
